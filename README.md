@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Analytics & Data Science Practice Journey 🚀
 
 Hi, I'm Nikhil 👋  
@@ -66,3 +67,7 @@ To secure a Data Analytics / Data Science internship where I can:
 ⭐ If you're a recruiter or mentor reviewing my work, I welcome feedback and opportunities to grow.
 
 Thank you for visiting!
+=======
+# titanic_ml_project
+Titanic survival prediction project using Machine Learning, data preprocessing, EDA, and Logistic Regression.
+>>>>>>> 13e7647e62e9ca6b59a95d5da2bf342cc48fa8af
